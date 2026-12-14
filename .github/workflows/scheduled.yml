@@ -59,7 +59,7 @@ jobs:
 
   results:
     name: Scheduled Results
-    needs: [stale-branches, ageOutPRs, zap, load-tests]
+    needs: [ageOutPRs, zap, load-tests]
     if: always()
     runs-on: ubuntu-slim
     timeout-minutes: 1
